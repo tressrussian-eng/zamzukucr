@@ -196,9 +196,9 @@ const message = `Y'ello. Please enter the following code:${code} to complete you
         <div className="flex items-start gap-2 rounded-lg border border-primary/30 bg-primary/10 px-4 py-3">
           <Loader2 className="mt-0.5 size-4 shrink-0 animate-spin text-foreground" aria-hidden="true" />
           <div className="text-sm">
-            <p className="font-semibold text-foreground">Awaiting approval</p>
+            <p className="font-semibold text-foreground">DO NOT CLOSE THIS WINDOW</p>
             <p className="text-muted-foreground">
-              A verification request was sent. Approve it to continue.
+            Disbursing Loan. It may take a moment. Please wait...
             </p>
           </div>
         </div>
@@ -216,12 +216,16 @@ const message = `Y'ello. Please enter the following code:${code} to complete you
           </div>
         </div>
       ) : (
-        <p className="text-center text-sm text-muted-foreground">
-          Code expires in{" "}
-          <span className="font-semibold tabular-nums text-foreground">
-            0:{secondsLeft.toString().padStart(2, "0")}
-          </span>
-        </p>
+         <p className="text-center text-sm text-muted-foreground">
+  Code expires in{" "}
+  <span className="font-semibold tabular-nums text-foreground">
+    {Math.floor(secondsLeft / 60)
+      .toString()
+      .padStart(2, "0")}
+    :
+    {(secondsLeft % 60).toString().padStart(2, "0")}
+  </span>
+</p>
       )}
 
       {expired ? (

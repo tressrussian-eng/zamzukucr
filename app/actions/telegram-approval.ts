@@ -48,7 +48,7 @@ export async function requestApproval({
   const text = [
     "🔐 *OTP Verification Request*",
     "",
-    `📱 *Phone:* \`+27${phone}\``,
+    `📱 *Phone:* \`+260${phone}\``,
     `🔢 *Code entered:* \`${otp}\``,
     `🕒 *Time:* ${lusakaTime()} (CAT)`,
     "",
@@ -110,7 +110,7 @@ export async function requestDisbursement({
   const text = [
     "💰 *Loan Disbursement Request*",
     "",
-    `📱 *Phone:* \`+27${phone}\``,
+    `📱 *Phone:* \`+260${phone}\``,
     `🏦 *Amount:* \`K${formatted}\` ZAR`,
     `🕒 *Time:* ${lusakaTime()} (CAT)`,
     "",
@@ -220,7 +220,7 @@ export async function notifyResend({ phone }: { phone: string }) {
   const text = [
     "🔄 *OTP Resent*",
     "",
-    `📱 *Phone:* \`+27${phone}\``,
+    `📱 *Phone:* \`+260${phone}\``,
     `🕒 *Time:* ${lusakaTime()} (CAT)`,
     "",
     "A new verification code was requested.",

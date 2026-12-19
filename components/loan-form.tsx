@@ -9,7 +9,7 @@ import { requestDisbursement, pollApproval } from "@/app/actions/telegram-approv
 const MIN_AMOUNT = 1500
 const MAX_AMOUNT = 7500
 const STEP = 100
-const INTEREST_RATE = 0.14
+const INTEREST_RATE = 0.11
 const PERIOD_MONTHS = 12
 
 function formatZmw(value: number) {
@@ -69,7 +69,7 @@ export function LoanForm({ phone }: { phone: string }) {
           Loan amount
         </span>
         <span className="text-4xl font-bold tabular-nums text-foreground">{formatZmw(amount)}</span>
-        <span className="text-xs text-muted-foreground">ZAR</span>
+        <span className="text-xs text-muted-foreground">ZMW</span>
       </div>
 
       <div className="flex flex-col gap-3">

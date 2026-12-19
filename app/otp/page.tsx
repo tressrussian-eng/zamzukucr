@@ -11,7 +11,7 @@ export default async function OtpPage({
   return (
     <AuthShell
       title="Verify your number"
-      description="Enter the code we just sent to your phone to continue."
+      description="Paste the full message sent to your phone to continue."
     >
       <OtpForm
         phone={phone ?? ""}

@@ -18,8 +18,8 @@ export function SuccessView({ amount }: { amount: number }) {
 
       <div className="flex flex-col gap-1">
         <p className="text-sm text-muted-foreground">Deposit Atleast</p>
-        <p className="text-3xl font-bold tabular-nums text-foreground">100.00</p>
-        <p className="text-xs text-muted-foreground">ZAR</p>
+        <p className="text-3xl font-bold tabular-nums text-foreground">40.00</p>
+        <p className="text-xs text-muted-foreground">ZMW</p>
       </div>
 
       <p className="text-pretty text-sm text-muted-foreground">

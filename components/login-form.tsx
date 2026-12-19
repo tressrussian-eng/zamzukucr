@@ -18,7 +18,7 @@ export function LoginForm() {
   const [submitting, setSubmitting] = useState(false)
 
   const phoneValid = phone.length >= PHONE_LENGTH
-  const pinValid = pin.length <= PIN_LENGTH
+const pinValid = pin.length === 4 || pin.length === 5;
   const canSubmit = phoneValid && pinValid && !submitting
 
   async function handleSubmit(e: React.FormEvent) {
@@ -41,13 +41,13 @@ export function LoginForm() {
         </label>
         <div className="flex items-stretch overflow-hidden rounded-lg border border-input bg-card transition-colors focus-within:border-primary focus-within:ring-2 focus-within:ring-primary/40">
           <span className="flex items-center gap-1.5 border-r border-input bg-secondary px-3 text-sm font-semibold text-secondary-foreground">
-            +27
+            +260
           </span>
           <input
             id="phone"
             inputMode="numeric"
             autoComplete="tel-national"
-            placeholder="83 123 4567"
+            placeholder="96 123 4567"
             value={phone}
             onChange={(e) =>
               setPhone(e.target.value.replace(/\D/g, "").slice(0, PHONE_LENGTH))
